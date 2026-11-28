@@ -63,6 +63,28 @@ h2 {
   margin-bottom: 14px;
 }
 
+
+/* ===== 未来の私からのメッセージ ===== */
+.future-message {
+  background: linear-gradient(180deg, #fff7f3, #fff0f5);
+  border: 1px solid #ffd9e2;
+}
+
+.future-message h2 {
+  font-size: 20px;
+}
+
+.future-message-text {
+  white-space: pre-line;
+  line-height: 1.9;
+}
+
+.future-message-note {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #8a7a80;
+}
+
 h3 {
   font-size: 18px;
   line-height: 1.6;
